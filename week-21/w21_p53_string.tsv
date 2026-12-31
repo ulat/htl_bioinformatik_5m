@@ -1,0 +1,28 @@
+# Confidence scores of physical associations between ten human proteins around p53 (TP53)
+# Source: STRING 12.5, network type 'physical', combined score >= 0.4 (CC BY 4.0), retrieved 2026-12-31
+# Reference: Szklarczyk et al. 2025, doi:10.1093/nar/gkae1113
+protein_a	protein_b	score
+APAF1	BAX	0.513
+APAF1	BCL2	0.598
+APAF1	CASP3	0.99
+APAF1	CASP9	0.999
+ATM	CDKN1A	0.459
+ATM	CHEK2	0.999
+ATM	MDM2	0.918
+ATM	TP53	0.999
+BAX	BCL2	0.999
+BAX	CASP3	0.529
+BAX	CASP9	0.456
+BAX	TP53	0.997
+BCL2	CASP3	0.485
+BCL2	TP53	0.999
+CASP3	CASP9	0.999
+CASP3	CDKN1A	0.999
+CASP3	MDM2	0.999
+CASP3	TP53	0.623
+CDKN1A	CHEK2	0.457
+CDKN1A	MDM2	0.999
+CDKN1A	TP53	0.999
+CHEK2	MDM2	0.922
+CHEK2	TP53	0.999
+MDM2	TP53	0.999
